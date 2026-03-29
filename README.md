@@ -1,63 +1,138 @@
 # UpNext
 
-A project blueprint generator I built to solve a real problem — most students (including me) waste weeks figuring out *what* to build for their portfolio. UpNext takes your resume, your target role, and a rough idea, and gives you a structured, domain-specific project plan in under a minute.
+**UpNext** is a deliberately engineered, rule-driven project blueprint generator designed to eliminate one of the most persistent inefficiencies in early technical careers: the inability to translate vague ambition into structured, portfolio-grade execution.
 
-No LLMs. No API keys. No cloud bills. Runs entirely on your machine.
+It operationalizes intent.
 
----
+Instead of spending weeks oscillating between ideas, uncertainty, and over-engineering, UpNext synthesizes your **resume, target role, and conceptual direction** into a rigorously structured, domain-aligned project architecture—within seconds.
 
-## What it actually does
+No speculative AI outputs. No opaque model behavior. No external dependencies.
 
-You fill in 7 fields. The backend reads your resume PDF, detects your skills, scores your resume against the target domain, and generates:
-
-- A project title and overview
-- A resume impact score (5 dimensions, max 50)
-- Project goals tailored to your target role
-- Feature modules with descriptions
-- A recommended free/paid tech stack
-- A phased implementation plan
-- Resources, advanced extensions
-- A ready-to-paste AI coding prompt (3 detail levels)
-
-Everything is rule-based — `templates.json` and `tech_stack.json` drive the content, `app.py` drives the logic.
+A deterministic system. Fully local. Entirely under your control.
 
 ---
 
-## Stack
+## Conceptual Premise
 
-**Frontend:** Vanilla HTML/CSS/JS — GSAP for animations, particles.js for the background, VanillaTilt for card effects, Bootstrap 5 for layout.
+Most portfolio projects fail not because of poor execution, but because of poor **problem framing**.
 
-**Backend:** Flask + pdfplumber. That's it.
+UpNext addresses this by acting as a **decision compression engine**:
+
+* It interprets your existing skill surface
+* Benchmarks it against a defined professional trajectory
+* Produces a project blueprint that is not just buildable—but strategically valuable
+
+The result is not merely a project idea, but a **portfolio asset with intent, direction, and measurable impact alignment**
 
 ---
 
-## Setup
+## System Capabilities
 
-### Backend
+Given a constrained set of structured inputs, UpNext produces a multi-dimensional output architecture:
+
+* **Project Title & Strategic Overview**
+  A concise yet directionally aligned project definition
+
+* **Resume Impact Scoring System (50-point scale)**
+  Evaluated across five independent dimensions to quantify portfolio strength
+
+* **Role-Specific Project Objectives**
+  Explicit alignment with industry expectations for the selected role
+
+* **Feature Architecture Breakdown**
+  Modular decomposition of the system into implementable units
+
+* **Technology Stack Recommendation**
+  Dual-path suggestions (free vs paid) based on scalability and realism
+
+* **Phased Implementation Roadmap**
+  Chronological execution plan to reduce cognitive overload
+
+* **Curated Resource Layer**
+  Focused references to accelerate development velocity
+
+* **Advanced Extension Vectors**
+  Strategic upgrades to elevate the project beyond baseline expectations
+
+* **AI Coding Prompt Generator**
+  Structured prompts (multi-granularity) to bootstrap downstream development workflows
+
+All outputs are derived through deterministic logic layers powered by:
+
+* `templates.json` (domain intelligence)
+* `tech_stack.json` (tooling intelligence)
+* `app.py` (execution logic)
+
+---
+
+## Architectural Philosophy
+
+UpNext is intentionally **non-LLM-dependent**.
+
+This is not a limitation—it is a design choice.
+
+* Predictability over probabilistic outputs
+* Transparency over abstraction
+* Zero operational cost over recurring API dependencies
+* Full offline operability
+
+The system is designed to be **inspectable, extensible, and hackable**—not a black box.
+
+---
+
+## Technology Stack
+
+**Frontend Layer**
+A deliberately lightweight yet visually responsive interface:
+
+* Vanilla HTML, CSS, JavaScript
+* GSAP for motion orchestration
+* particles.js for environmental depth
+* VanillaTilt for micro-interactions
+* Bootstrap 5 for structural consistency
+
+**Backend Layer**
+A minimalistic yet functional processing core:
+
+* Flask (routing and orchestration)
+* pdfplumber (resume parsing and text extraction)
+
+No superfluous abstractions. No unnecessary frameworks.
+
+---
+
+## Local Setup
+
+### Backend Initialization
 
 ```bash
 python -m venv venv
-venv\Scripts\activate        # Windows
-# source venv/bin/activate   # macOS/Linux
+venv\Scripts\activate
 
 pip install flask flask-cors pdfplumber
 
 python app.py
-# Runs at http://localhost:5000
 ```
 
-### Frontend
-
-```bash
-python -m http.server 8080
-# Open http://localhost:8080
-```
-
-Both need to run simultaneously — Flask on 5000, static server on 8080.
+The backend will be available at:
+http://localhost:5000
 
 ---
 
-## File structure
+### Frontend Initialization
+
+```bash
+python -m http.server 8080
+```
+
+Access the interface at:
+http://localhost:8080
+
+Both services must run concurrently for full system functionality.
+
+---
+
+## Repository Structure
 
 ```
 UpNext/
@@ -65,41 +140,59 @@ UpNext/
 ├── styles.css
 ├── scripts.js
 ├── app.py
-├── templates.json      ← goals, features, plans, resources per domain
-└── tech_stack.json     ← free + paid stack per domain
+├── templates.json
+├── tech_stack.json
 ```
 
----
-
-## Extending it
-
-The whole system is designed to be edited, not just run.
-
-- **New domain:** Add a matching key to both `templates.json` and `tech_stack.json`
-- **New skills:** Extend `known_skills` in `parse_skills_from_text()` in `app.py`
-- **Replace rule-based output with AI:** Any `generate_*` function in `app.py` can be swapped for an LLM call — the response schema stays the same
+Each file is purposefully scoped to maintain clarity and reduce cognitive overhead during modification.
 
 ---
 
-## API
+## Extensibility Model
 
-`POST /api/generate` — multipart/form-data
+UpNext is not a static tool—it is a **framework for controlled evolution**.
 
-| Field | Required |
-|---|---|
-| `user_name` | ✅ |
-| `target_job` | ✅ |
-| `project_description` | ✅ |
-| `domain` | ✅ |
-| `experience_level` | ✅ |
-| `tech_stack_pref` | ✅ |
-| `resume_pdf` | ✅ |
+* **Domain Expansion**
+  Introduce new domains by extending both `templates.json` and `tech_stack.json`
 
-`GET /api/health` — sanity check
+* **Skill Detection Enhancement**
+  Expand `known_skills` within `parse_skills_from_text()` for improved parsing accuracy
+
+* **AI Integration (Optional)**
+  Replace any `generate_*` function with an LLM pipeline while preserving output schema integrity
+
+The system is architected such that **every layer can be replaced without breaking the whole**
 
 ---
 
-## Design tokens
+## API Specification
+
+### Generate Blueprint
+
+`POST /api/generate`
+Content-Type: multipart/form-data
+
+| Field               | Requirement |
+| ------------------- | ----------- |
+| user_name           | Required    |
+| target_job          | Required    |
+| project_description | Required    |
+| domain              | Required    |
+| experience_level    | Required    |
+| tech_stack_pref     | Required    |
+| resume_pdf          | Required    |
+
+---
+
+### Health Check
+
+`GET /api/health`
+
+A lightweight endpoint to verify backend availability.
+
+---
+
+## Design System
 
 ```
 --bg-deep:    #1D1616
@@ -107,18 +200,35 @@ The whole system is designed to be edited, not just run.
 --accent-1:   #8E1616
 --accent-2:   #D84040
 --text-main:  #EEEEEE
-Font display: Bebas Neue
-Font body:    DM Sans
 ```
 
-Chose this palette deliberately — dark warm tones instead of the typical cold dark theme most dev tools use. The red accent pulls from the idea of something being marked, highlighted, important.
+Typography:
+
+* Display: Bebas Neue
+* Body: DM Sans
+
+The visual language intentionally deviates from conventional cold-dark palettes, opting instead for **warm, assertive tonal depth**. The accent system emphasizes **focus, urgency, and directional clarity**.
 
 ---
 
-## Requirements
+## Operational Requirements
 
-- Python 3.10+
-- Modern browser (Chrome/Firefox/Edge)
-- Flask, flask-cors, pdfplumber
+* Python 3.10 or higher
+* Modern browser (Chromium-based or equivalent)
+* Flask, flask-cors, pdfplumber
+
+No additional infrastructure required.
 
 ---
+
+## Closing Perspective
+
+UpNext is not positioned as a novelty tool.
+
+It is a **precision instrument** for individuals who recognize that in a saturated technical landscape, **what you build matters as much as how you build it**.
+
+It reduces ambiguity.
+It enforces structure.
+It accelerates meaningful output.
+
+And most importantly—it ensures that effort compounds, rather than dissipates.
