@@ -1,0 +1,230 @@
+{
+  "Machine Learning / AI": {
+    "free": [
+      {"emoji": "🐍", "name": "Python 3.11",     "role": "Primary Language"},
+      {"emoji": "🔥", "name": "PyTorch",          "role": "Deep Learning"},
+      {"emoji": "🌲", "name": "Scikit-learn",     "role": "Classical ML"},
+      {"emoji": "🐼", "name": "Pandas + NumPy",   "role": "Data Manipulation"},
+      {"emoji": "⚡", "name": "FastAPI",           "role": "Model Serving API"},
+      {"emoji": "📊", "name": "MLflow",            "role": "Experiment Tracking"},
+      {"emoji": "🐋", "name": "Docker",            "role": "Containerisation"},
+      {"emoji": "🗄️", "name": "PostgreSQL",        "role": "Metadata Storage"}
+    ],
+    "paid": [
+      {"emoji": "🏗️", "name": "AWS SageMaker",   "role": "Managed Training & Deploy"},
+      {"emoji": "🧠", "name": "OpenAI API",        "role": "Foundation Model"},
+      {"emoji": "🔍", "name": "Pinecone",          "role": "Vector Database"},
+      {"emoji": "📡", "name": "Weights & Biases",  "role": "Advanced Experiment Tracking"},
+      {"emoji": "🚀", "name": "Modal",             "role": "Serverless GPU Inference"}
+    ]
+  },
+  "Web Development": {
+    "free": [
+      {"emoji": "⚛️", "name": "React / Next.js",  "role": "Frontend Framework"},
+      {"emoji": "🐍", "name": "FastAPI / Django",  "role": "Backend Framework"},
+      {"emoji": "🐘", "name": "PostgreSQL",        "role": "Primary Database"},
+      {"emoji": "🔴", "name": "Redis",             "role": "Cache & Sessions"},
+      {"emoji": "🐋", "name": "Docker + Compose",  "role": "Local Dev & Deploy"},
+      {"emoji": "🔄", "name": "GitHub Actions",    "role": "CI/CD"},
+      {"emoji": "🎨", "name": "Tailwind CSS",      "role": "Styling"},
+      {"emoji": "🧪", "name": "Playwright",        "role": "E2E Testing"}
+    ],
+    "paid": [
+      {"emoji": "🔥", "name": "Firebase",         "role": "BaaS — Auth, DB, Hosting"},
+      {"emoji": "☁️", "name": "Vercel Pro",        "role": "Managed Frontend Hosting"},
+      {"emoji": "🔐", "name": "Auth0",             "role": "Enterprise Auth"},
+      {"emoji": "📧", "name": "SendGrid",          "role": "Transactional Email"},
+      {"emoji": "📡", "name": "PlanetScale",       "role": "Serverless MySQL"}
+    ]
+  },
+  "Data Science / Analytics": {
+    "free": [
+      {"emoji": "🐍", "name": "Python + Jupyter", "role": "Analysis Environment"},
+      {"emoji": "🐼", "name": "Pandas + NumPy",   "role": "Data Manipulation"},
+      {"emoji": "📊", "name": "Plotly / Dash",    "role": "Interactive Visualisation"},
+      {"emoji": "🌊", "name": "Streamlit",        "role": "Rapid Dashboard Prototyping"},
+      {"emoji": "🦆", "name": "DuckDB",           "role": "In-Process Analytics SQL"},
+      {"emoji": "✅", "name": "Great Expectations","role": "Data Quality Validation"},
+      {"emoji": "🔄", "name": "Apache Airflow",   "role": "Pipeline Orchestration"},
+      {"emoji": "📦", "name": "DVC",              "role": "Data Version Control"}
+    ],
+    "paid": [
+      {"emoji": "📊", "name": "Tableau",          "role": "Enterprise BI"},
+      {"emoji": "❄️", "name": "Snowflake",        "role": "Cloud Data Warehouse"},
+      {"emoji": "🔗", "name": "dbt Cloud",        "role": "Managed Data Transformation"},
+      {"emoji": "📡", "name": "Fivetran",         "role": "Managed ETL Connectors"},
+      {"emoji": "🔍", "name": "Databricks",       "role": "Unified Data & AI Platform"}
+    ]
+  },
+  "Cybersecurity": {
+    "free": [
+      {"emoji": "🐍", "name": "Python + Scapy",  "role": "Network Scripting"},
+      {"emoji": "🔍", "name": "Nmap",             "role": "Network Scanning"},
+      {"emoji": "🕵️", "name": "Wireshark",        "role": "Packet Analysis"},
+      {"emoji": "🛡️", "name": "OWASP ZAP",       "role": "Web App Scanning"},
+      {"emoji": "📊", "name": "ELK Stack",        "role": "SIEM / Log Analysis"},
+      {"emoji": "🐲", "name": "Metasploit",       "role": "Exploitation Framework"},
+      {"emoji": "🔑", "name": "Hashcat",          "role": "Credential Auditing"},
+      {"emoji": "📋", "name": "MITRE ATT&CK",    "role": "Threat Intelligence Framework"}
+    ],
+    "paid": [
+      {"emoji": "🛡️", "name": "Splunk",          "role": "Enterprise SIEM"},
+      {"emoji": "🔐", "name": "CrowdStrike",      "role": "EDR Platform"},
+      {"emoji": "🌐", "name": "Qualys",           "role": "Cloud Vulnerability Mgmt"},
+      {"emoji": "🔍", "name": "Burp Suite Pro",   "role": "Web App Pentesting"},
+      {"emoji": "🚨", "name": "PagerDuty",        "role": "Incident Response"}
+    ]
+  },
+  "DevOps / Cloud": {
+    "free": [
+      {"emoji": "🐋", "name": "Docker",           "role": "Containerisation"},
+      {"emoji": "⎈", "name": "Kubernetes / k3s",  "role": "Container Orchestration"},
+      {"emoji": "🏗️", "name": "Terraform",        "role": "Infrastructure as Code"},
+      {"emoji": "📈", "name": "Prometheus",        "role": "Metrics Collection"},
+      {"emoji": "📊", "name": "Grafana",           "role": "Dashboards & Alerting"},
+      {"emoji": "🔄", "name": "GitHub Actions",    "role": "CI/CD"},
+      {"emoji": "📋", "name": "Argo CD",           "role": "GitOps Deployment"},
+      {"emoji": "🔒", "name": "Vault (HashiCorp)", "role": "Secrets Management"}
+    ],
+    "paid": [
+      {"emoji": "☁️", "name": "AWS / GCP / Azure","role": "Cloud Provider"},
+      {"emoji": "🚀", "name": "Datadog",          "role": "Full-Stack Observability"},
+      {"emoji": "🔐", "name": "Snyk",             "role": "Security Scanning"},
+      {"emoji": "⎈", "name": "EKS / GKE / AKS",  "role": "Managed Kubernetes"},
+      {"emoji": "📡", "name": "PagerDuty",        "role": "On-Call Alerting"}
+    ]
+  },
+  "Mobile Development": {
+    "free": [
+      {"emoji": "📱", "name": "React Native / Flutter","role": "Cross-Platform Framework"},
+      {"emoji": "🔥", "name": "Firebase (free tier)","role": "Auth, DB, Push Notifications"},
+      {"emoji": "🗄️", "name": "SQLite / Hive",    "role": "Local Storage"},
+      {"emoji": "🗺️", "name": "Mapbox (free tier)","role": "Maps & Location"},
+      {"emoji": "🧪", "name": "Detox",             "role": "E2E Testing"},
+      {"emoji": "📊", "name": "Firebase Analytics","role": "Usage Tracking (Free)"},
+      {"emoji": "🔄", "name": "GitHub Actions",    "role": "CI/CD"},
+      {"emoji": "🎨", "name": "Storybook",         "role": "Component Library"}
+    ],
+    "paid": [
+      {"emoji": "🔔", "name": "OneSignal / Braze", "role": "Push Notification Platform"},
+      {"emoji": "📊", "name": "Mixpanel",          "role": "Advanced Product Analytics"},
+      {"emoji": "🐛", "name": "Sentry",            "role": "Crash Reporting"},
+      {"emoji": "☁️", "name": "AWS Amplify",       "role": "Managed Backend"},
+      {"emoji": "💰", "name": "RevenueCat",        "role": "In-App Purchase Management"}
+    ]
+  },
+  "Blockchain / Web3": {
+    "free": [
+      {"emoji": "⛏️", "name": "Hardhat",          "role": "Local Blockchain Dev Environment"},
+      {"emoji": "📜", "name": "Solidity",          "role": "Smart Contract Language"},
+      {"emoji": "⚛️", "name": "React + ethers.js", "role": "dApp Frontend"},
+      {"emoji": "🔍", "name": "Slither",           "role": "Static Analysis (Free)"},
+      {"emoji": "🔐", "name": "OpenZeppelin",      "role": "Audited Contract Library"},
+      {"emoji": "🧪", "name": "Waffle / Chai",     "role": "Contract Testing"},
+      {"emoji": "📡", "name": "Alchemy (free tier)","role": "RPC Node Provider"},
+      {"emoji": "🌐", "name": "IPFS / Pinata",     "role": "Decentralised Storage"}
+    ],
+    "paid": [
+      {"emoji": "🔗", "name": "Chainlink",         "role": "Oracle Network"},
+      {"emoji": "📊", "name": "Dune Analytics",    "role": "On-Chain Analytics"},
+      {"emoji": "🛡️", "name": "Consensys Diligence","role": "Professional Audit"},
+      {"emoji": "🚀", "name": "Alchemy Pro",       "role": "Enterprise Node Access"},
+      {"emoji": "💾", "name": "TheGraph (hosted)",  "role": "Managed Subgraph Indexing"}
+    ]
+  },
+  "Computer Vision": {
+    "free": [
+      {"emoji": "🐍", "name": "Python + PyTorch",  "role": "Primary Framework"},
+      {"emoji": "👁️", "name": "OpenCV",            "role": "Image Processing"},
+      {"emoji": "🎯", "name": "Ultralytics YOLO",  "role": "Object Detection"},
+      {"emoji": "🏷️", "name": "Label Studio",      "role": "Data Annotation (Free)"},
+      {"emoji": "🎨", "name": "Albumentations",    "role": "Data Augmentation"},
+      {"emoji": "⚡", "name": "FastAPI",            "role": "Inference API"},
+      {"emoji": "📊", "name": "Weights & Biases",  "role": "Training Tracking (Free tier)"},
+      {"emoji": "🚀", "name": "ONNX Runtime",      "role": "Optimised Inference"}
+    ],
+    "paid": [
+      {"emoji": "🤖", "name": "Roboflow",           "role": "Managed Annotation & Training"},
+      {"emoji": "⚡", "name": "TensorRT",            "role": "NVIDIA GPU Optimisation"},
+      {"emoji": "☁️", "name": "AWS Rekognition",    "role": "Managed CV API"},
+      {"emoji": "🔍", "name": "Google Vision AI",   "role": "Cloud Vision API"},
+      {"emoji": "🏗️", "name": "Azure CV",           "role": "Enterprise Vision Platform"}
+    ]
+  },
+  "NLP / LLM": {
+    "free": [
+      {"emoji": "🤗", "name": "HuggingFace Transformers","role": "Model Hub & Inference"},
+      {"emoji": "🔗", "name": "LangChain",          "role": "LLM Orchestration"},
+      {"emoji": "🗂️", "name": "ChromaDB / FAISS",  "role": "Vector Store (Free)"},
+      {"emoji": "🌊", "name": "Streamlit",          "role": "Chat UI"},
+      {"emoji": "⚡", "name": "Ollama",             "role": "Local LLM Runtime"},
+      {"emoji": "🐍", "name": "spaCy + NLTK",       "role": "NLP Utilities"},
+      {"emoji": "📊", "name": "RAGAS",              "role": "RAG Evaluation (Free)"},
+      {"emoji": "🔒", "name": "Guardrails AI",      "role": "Output Validation (Free)"}
+    ],
+    "paid": [
+      {"emoji": "🧠", "name": "OpenAI GPT-4o",     "role": "Foundation LLM"},
+      {"emoji": "🔍", "name": "Pinecone",           "role": "Managed Vector DB"},
+      {"emoji": "🤖", "name": "Anthropic Claude",   "role": "Enterprise LLM"},
+      {"emoji": "📡", "name": "Cohere",             "role": "Embeddings & Reranking"},
+      {"emoji": "🛡️", "name": "Nemo Guardrails",   "role": "Enterprise Safety Layer"}
+    ]
+  },
+  "Embedded / IoT": {
+    "free": [
+      {"emoji": "🐍", "name": "MicroPython / C++",  "role": "Firmware Language"},
+      {"emoji": "📡", "name": "MQTT (Mosquitto)",   "role": "IoT Messaging Protocol"},
+      {"emoji": "⏱️", "name": "InfluxDB (OSS)",     "role": "Time-Series Database"},
+      {"emoji": "📊", "name": "Grafana",            "role": "Sensor Dashboard"},
+      {"emoji": "🔗", "name": "Node-RED",           "role": "Visual Flow Programming"},
+      {"emoji": "🐧", "name": "Linux / Raspberry Pi","role": "Edge Computing Platform"},
+      {"emoji": "🔌", "name": "PlatformIO",         "role": "Embedded IDE (Free)"},
+      {"emoji": "☁️", "name": "ThingsBoard (CE)",   "role": "IoT Platform (Free)"}
+    ],
+    "paid": [
+      {"emoji": "☁️", "name": "AWS IoT Core",       "role": "Managed IoT Cloud"},
+      {"emoji": "📡", "name": "Azure IoT Hub",      "role": "Enterprise IoT Platform"},
+      {"emoji": "🔐", "name": "Particle Cloud",     "role": "IoT Device Management"},
+      {"emoji": "📊", "name": "InfluxDB Cloud",     "role": "Managed Time-Series DB"},
+      {"emoji": "🚨", "name": "PagerDuty",         "role": "Alerting & On-Call"}
+    ]
+  },
+  "Game Development": {
+    "free": [
+      {"emoji": "🎮", "name": "Unity (Personal)",   "role": "Game Engine"},
+      {"emoji": "🐕", "name": "Godot Engine",       "role": "Open-Source Game Engine"},
+      {"emoji": "🔷", "name": "C# / GDScript",      "role": "Scripting Language"},
+      {"emoji": "🎵", "name": "FMOD (Free Indie)",  "role": "Audio Engine"},
+      {"emoji": "🎨", "name": "Aseprite",           "role": "Pixel Art Tool"},
+      {"emoji": "🗺️", "name": "Tiled Map Editor",  "role": "Level Design"},
+      {"emoji": "🔄", "name": "GitHub Actions",     "role": "Build Automation"},
+      {"emoji": "🌐", "name": "Itch.io",            "role": "Free Game Publishing Platform"}
+    ],
+    "paid": [
+      {"emoji": "⚡", "name": "Unreal Engine",      "role": "AAA Game Engine"},
+      {"emoji": "📡", "name": "Photon Engine",      "role": "Multiplayer Networking"},
+      {"emoji": "🔔", "name": "Firebase",           "role": "Leaderboard & Analytics"},
+      {"emoji": "📊", "name": "GameAnalytics",      "role": "Player Telemetry"},
+      {"emoji": "💰", "name": "Unity IAP / Gaming Services","role": "Monetisation"}
+    ]
+  },
+  "Other": {
+    "free": [
+      {"emoji": "🐍", "name": "Python / Node.js",  "role": "Backend Language"},
+      {"emoji": "⚡", "name": "FastAPI / Express",  "role": "API Framework"},
+      {"emoji": "🐘", "name": "PostgreSQL",         "role": "Relational Database"},
+      {"emoji": "🔴", "name": "Redis",              "role": "Cache & Queues"},
+      {"emoji": "🐋", "name": "Docker",             "role": "Containerisation"},
+      {"emoji": "🔄", "name": "GitHub Actions",     "role": "CI/CD"},
+      {"emoji": "📊", "name": "Grafana",            "role": "Monitoring"},
+      {"emoji": "🧪", "name": "Pytest / Jest",      "role": "Testing"}
+    ],
+    "paid": [
+      {"emoji": "☁️", "name": "AWS / GCP",          "role": "Cloud Platform"},
+      {"emoji": "📡", "name": "Datadog",            "role": "Observability"},
+      {"emoji": "🔐", "name": "Auth0",              "role": "Managed Auth"},
+      {"emoji": "📧", "name": "SendGrid",           "role": "Email Service"},
+      {"emoji": "🚨", "name": "PagerDuty",         "role": "Incident Management"}
+    ]
+  }
+}

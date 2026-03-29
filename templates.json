@@ -1,0 +1,526 @@
+{
+  "title_templates": {
+    "Machine Learning / AI": [
+      "{core} Intelligence Engine — AI-Powered Insights for {job}",
+      "SmartPredict: {core} ML Pipeline for Real-World Impact",
+      "{core} AutoML: End-to-End Machine Learning Framework"
+    ],
+    "Web Development": [
+      "{core} Platform — Full-Stack Web App for {job}",
+      "BuildFast: {core} Web Application with Modern Architecture",
+      "{core} Hub — Scalable Web Solution"
+    ],
+    "Data Science / Analytics": [
+      "{core} Analytics Dashboard — Data-Driven Decisions",
+      "DataFlow: {core} Insights & Visualisation Platform",
+      "{core} Intelligence — Predictive Analytics Suite"
+    ],
+    "Cybersecurity": [
+      "{core} ShieldOps — Automated Security Monitoring System",
+      "SecureScope: {core} Threat Intelligence Platform",
+      "{core} Sentinel — Real-Time Intrusion Detection"
+    ],
+    "DevOps / Cloud": [
+      "{core} InfraOps — Cloud-Native Deployment Pipeline",
+      "FlowOps: {core} Automated CI/CD & Infrastructure Manager",
+      "{core} CloudBridge — Multi-Cloud Orchestration Platform"
+    ],
+    "Mobile Development": [
+      "{core} Mobile — Cross-Platform App for {job}",
+      "AppForge: {core} Native Mobile Experience",
+      "{core} Connect — Mobile-First Application"
+    ],
+    "Blockchain / Web3": [
+      "{core} DeFi Protocol — Decentralised Finance Solution",
+      "ChainForge: {core} Smart Contract Platform",
+      "{core} Web3 — Blockchain-Powered Application"
+    ],
+    "Computer Vision": [
+      "{core} VisionAI — Real-Time Object Detection System",
+      "SeeThrough: {core} Computer Vision Analytics",
+      "{core} Sight — Intelligent Image Processing Platform"
+    ],
+    "NLP / LLM": [
+      "{core} LinguaAI — Natural Language Processing Suite",
+      "TextMind: {core} LLM-Powered Application",
+      "{core} Understand — Conversational AI Platform"
+    ],
+    "Embedded / IoT": [
+      "{core} EdgeOS — Smart IoT Monitoring System",
+      "IoTFlow: {core} Embedded Intelligence Platform",
+      "{core} Sense — Real-Time IoT Data Pipeline"
+    ],
+    "Game Development": [
+      "{core} GameEngine — Immersive 2D/3D Experience",
+      "PlayForge: {core} Interactive Game Project",
+      "{core} World — Procedurally Generated Game"
+    ],
+    "Other": [
+      "{core} Pro — AI-Powered Solution for {job}",
+      "NexGen {core} — Intelligent Automation Platform",
+      "{core} Suite — Comprehensive Tool for {job}"
+    ]
+  },
+
+  "goals": {
+    "Machine Learning / AI": [
+      "Build and train a production-ready ML model with measurable accuracy",
+      "Create a reusable, modular ML pipeline (ingest → preprocess → train → deploy)",
+      "Implement explainability (SHAP/LIME) so stakeholders trust predictions",
+      "Set up MLflow or similar for experiment tracking and model versioning"
+    ],
+    "Web Development": [
+      "Deliver a fully responsive, accessible UI with sub-3s load times",
+      "Design a RESTful or GraphQL API with proper authentication",
+      "Implement CI/CD pipeline for automated testing and deployment",
+      "Achieve 90+ Lighthouse performance score"
+    ],
+    "Data Science / Analytics": [
+      "Collect, clean, and validate datasets with automated pipelines",
+      "Build interactive dashboards that communicate insights clearly",
+      "Apply statistical modelling to extract actionable business insights",
+      "Automate report generation with scheduled jobs"
+    ],
+    "Cybersecurity": [
+      "Implement real-time anomaly detection with low false-positive rate",
+      "Automate threat hunting and alerting workflows",
+      "Document attack surfaces and mitigation strategies",
+      "Produce a vulnerability assessment report as a deliverable"
+    ],
+    "DevOps / Cloud": [
+      "Automate infrastructure provisioning with IaC (Terraform/CDK)",
+      "Build a zero-downtime deployment pipeline",
+      "Set up centralised monitoring, logging, and alerting",
+      "Achieve >99.5% uptime in a simulated production environment"
+    ],
+    "Mobile Development": [
+      "Deliver a polished cross-platform mobile app with smooth UX",
+      "Implement offline-first data sync with conflict resolution",
+      "Integrate push notifications and background services",
+      "Publish to TestFlight / Play Console as a portfolio deliverable"
+    ],
+    "Blockchain / Web3": [
+      "Write and audit secure smart contracts on a test network",
+      "Implement a complete transaction lifecycle with error handling",
+      "Build a user-friendly dApp frontend connected to the blockchain",
+      "Document gas optimisation decisions"
+    ],
+    "Computer Vision": [
+      "Achieve >90% accuracy on a custom object detection task",
+      "Optimise inference latency to real-time (≥15 FPS)",
+      "Build a data annotation and augmentation pipeline",
+      "Export a deployable model in ONNX or TFLite format"
+    ],
+    "NLP / LLM": [
+      "Fine-tune or prompt-engineer a language model for domain-specific tasks",
+      "Build a retrieval-augmented generation (RAG) pipeline",
+      "Implement evaluation metrics (BLEU, ROUGE, human eval) to measure quality",
+      "Expose the model as a secure, rate-limited API endpoint"
+    ],
+    "Embedded / IoT": [
+      "Design and implement reliable sensor data acquisition at target frequency",
+      "Build edge processing logic with graceful fault recovery",
+      "Set up MQTT or HTTP data pipeline to cloud/dashboard",
+      "Demonstrate live telemetry visualisation"
+    ],
+    "Game Development": [
+      "Implement core game loop with consistent 60 FPS performance",
+      "Design modular scene management and asset loading systems",
+      "Implement basic AI for non-player characters",
+      "Package and distribute a playable build (WebGL / desktop)"
+    ],
+    "Other": [
+      "Define clear success metrics and measure them throughout development",
+      "Build a modular, well-documented codebase ready for handoff",
+      "Create a compelling demo or prototype to showcase to employers",
+      "Write thorough tests covering at least 70% of core logic"
+    ]
+  },
+
+  "features": {
+    "Machine Learning / AI": [
+      {"icon": "🧹", "name": "Data Preprocessing Pipeline", "description": "Automated data ingestion, cleaning, normalisation, and feature engineering."},
+      {"icon": "🏋️", "name": "Model Training Module", "description": "Configurable training loop with hyperparameter search and cross-validation."},
+      {"icon": "📊", "name": "Evaluation Dashboard", "description": "Metrics visualisation (accuracy, F1, ROC-AUC) with comparison between runs."},
+      {"icon": "🚀", "name": "REST API Serving Layer", "description": "FastAPI/Flask wrapper to serve predictions with request validation."},
+      {"icon": "💡", "name": "Explainability Module", "description": "SHAP or LIME integration to explain individual predictions."},
+      {"icon": "🔁", "name": "Retraining Pipeline", "description": "Scheduled or trigger-based retraining with data drift detection."}
+    ],
+    "Web Development": [
+      {"icon": "🎨", "name": "Responsive UI System", "description": "Component-based interface optimised for mobile, tablet, and desktop."},
+      {"icon": "🔐", "name": "Auth & Authorisation", "description": "JWT-based authentication with role-based access control (RBAC)."},
+      {"icon": "🗄️", "name": "RESTful API Backend", "description": "CRUD endpoints with input validation, error handling, and rate limiting."},
+      {"icon": "⚡", "name": "Real-Time Features", "description": "WebSocket support for live updates, notifications, or collaboration."},
+      {"icon": "🧪", "name": "Automated Test Suite", "description": "Unit + integration tests with CI pipeline to gate merges."},
+      {"icon": "📈", "name": "Analytics & Logging", "description": "User event tracking, error logging, and performance monitoring."}
+    ],
+    "Data Science / Analytics": [
+      {"icon": "📥", "name": "Data Ingestion Layer", "description": "Automated data collection from APIs, CSV, or databases with scheduling."},
+      {"icon": "🧼", "name": "Data Quality Engine", "description": "Automated validation, anomaly detection, and missing value imputation."},
+      {"icon": "📊", "name": "Interactive Dashboard", "description": "Plotly/Streamlit dashboard with filters, drill-down, and export."},
+      {"icon": "📉", "name": "Statistical Modelling", "description": "Regression, classification, or time-series analysis with interpretable outputs."},
+      {"icon": "📧", "name": "Automated Reporting", "description": "Scheduled PDF/email reports with key insights highlighted."},
+      {"icon": "🔗", "name": "Data API", "description": "REST API exposing processed data for downstream consumption."}
+    ],
+    "Cybersecurity": [
+      {"icon": "👁️", "name": "Log Ingestion & Parsing", "description": "Real-time log collection from multiple sources with structured parsing."},
+      {"icon": "🚨", "name": "Anomaly Detection Engine", "description": "ML or rule-based threat detection with configurable alert thresholds."},
+      {"icon": "📋", "name": "Incident Response Module", "description": "Automated playbooks triggered on alert conditions."},
+      {"icon": "🗺️", "name": "Attack Surface Mapper", "description": "Network topology and vulnerability inventory scanner."},
+      {"icon": "📈", "name": "Security Dashboard", "description": "Real-time SIEM-style overview with historical trend analysis."},
+      {"icon": "📝", "name": "Report Generator", "description": "Automated PDF compliance and vulnerability reports."}
+    ],
+    "DevOps / Cloud": [
+      {"icon": "🏗️", "name": "IaC Templates", "description": "Terraform or CDK scripts for reproducible environment provisioning."},
+      {"icon": "🔄", "name": "CI/CD Pipeline", "description": "Multi-stage pipeline: lint → test → build → deploy with rollback."},
+      {"icon": "📦", "name": "Container Orchestration", "description": "Docker + Kubernetes manifests for scalable microservice deployment."},
+      {"icon": "📡", "name": "Observability Stack", "description": "Prometheus + Grafana dashboards with custom alert rules."},
+      {"icon": "🔒", "name": "Secrets Management", "description": "Vault or AWS Secrets Manager integration for zero-hardcoded-secrets."},
+      {"icon": "💰", "name": "Cost Optimiser", "description": "Right-sizing recommendations and automated resource cleanup."}
+    ],
+    "Mobile Development": [
+      {"icon": "🎨", "name": "Design System & UI Kit", "description": "Reusable components with consistent theming and accessibility support."},
+      {"icon": "🔌", "name": "Offline-First Engine", "description": "Local SQLite / Hive store with background sync and conflict resolution."},
+      {"icon": "🔔", "name": "Push Notification Service", "description": "FCM/APNs integration with deep-link routing on tap."},
+      {"icon": "🔐", "name": "Biometric Auth", "description": "Face ID / fingerprint authentication with secure token storage."},
+      {"icon": "📍", "name": "Location & Maps Module", "description": "GPS tracking, geofencing, and map visualisation."},
+      {"icon": "📊", "name": "In-App Analytics", "description": "User journey tracking with funnel analysis and crash reporting."}
+    ],
+    "Blockchain / Web3": [
+      {"icon": "📜", "name": "Smart Contract Suite", "description": "Solidity contracts with unit tests (Hardhat/Foundry) and formal verification."},
+      {"icon": "🖥️", "name": "dApp Frontend", "description": "React + ethers.js interface for wallet connection and contract interaction."},
+      {"icon": "🔒", "name": "Access Control Layer", "description": "Role-based permissions enforced on-chain and in the frontend."},
+      {"icon": "📊", "name": "On-Chain Analytics", "description": "Event indexing and dashboard using The Graph or custom subgraph."},
+      {"icon": "🌉", "name": "Bridge Module", "description": "Cross-chain asset transfer with safety checks and retry logic."},
+      {"icon": "🛡️", "name": "Audit Trail", "description": "Immutable logging of all contract state changes with timestamps."}
+    ],
+    "Computer Vision": [
+      {"icon": "📷", "name": "Capture & Preprocess Module", "description": "Camera/video ingestion with frame extraction, resize, and normalisation."},
+      {"icon": "🧠", "name": "Detection / Classification Model", "description": "YOLO/ResNet-based model trained on custom dataset with augmentation."},
+      {"icon": "🏷️", "name": "Annotation Pipeline", "description": "Label Studio or Roboflow integration for efficient ground truth creation."},
+      {"icon": "⚡", "name": "Real-Time Inference Engine", "description": "Optimised pipeline achieving target FPS with batch processing support."},
+      {"icon": "📊", "name": "Performance Monitor", "description": "Live precision, recall, and FPS tracking with alert on degradation."},
+      {"icon": "🚀", "name": "Model Export & Deploy", "description": "ONNX/TFLite export with REST API wrapper for edge and cloud deployment."}
+    ],
+    "NLP / LLM": [
+      {"icon": "📚", "name": "Document Ingestion Pipeline", "description": "PDF/HTML/text loaders with chunking strategy for vector storage."},
+      {"icon": "🔍", "name": "RAG Retrieval Engine", "description": "Semantic search over embeddings (FAISS/ChromaDB) for context injection."},
+      {"icon": "💬", "name": "Conversational Interface", "description": "Chat UI with memory, streaming responses, and conversation history."},
+      {"icon": "⚗️", "name": "Prompt Engineering Toolkit", "description": "Prompt versioning, A/B testing, and evaluation harness."},
+      {"icon": "📏", "name": "Evaluation Suite", "description": "Automated quality scoring using BLEU, ROUGE, and custom rubrics."},
+      {"icon": "🚀", "name": "API & Rate-Limit Layer", "description": "FastAPI wrapper with usage tracking and per-user rate limiting."}
+    ],
+    "Embedded / IoT": [
+      {"icon": "📡", "name": "Sensor Acquisition Layer", "description": "Driver code for sensor interfacing with configurable sampling rates."},
+      {"icon": "🧮", "name": "Edge Processing Unit", "description": "On-device filtering, aggregation, and anomaly detection logic."},
+      {"icon": "📤", "name": "MQTT/HTTP Data Publisher", "description": "Reliable message delivery to cloud broker with QoS and retry."},
+      {"icon": "☁️", "name": "Cloud Ingest & Storage", "description": "Time-series database (InfluxDB/TimescaleDB) with downsampling policies."},
+      {"icon": "📊", "name": "Telemetry Dashboard", "description": "Grafana or custom live dashboard with alert thresholds."},
+      {"icon": "🔋", "name": "Power Management Module", "description": "Sleep-wake cycles and adaptive sampling to extend battery life."}
+    ],
+    "Game Development": [
+      {"icon": "🎮", "name": "Core Game Loop", "description": "Fixed-timestep update loop with frame interpolation for smooth rendering."},
+      {"icon": "🗺️", "name": "Level / Scene Manager", "description": "Streaming scene loader with progress tracking and transition effects."},
+      {"icon": "🤖", "name": "NPC AI System", "description": "Behaviour trees or state machines for believable enemy/NPC logic."},
+      {"icon": "🎵", "name": "Audio Engine", "description": "Spatial audio, background music, and dynamic sound mixing."},
+      {"icon": "💾", "name": "Save / Load System", "description": "Serialised game state with cloud sync and multiple save slots."},
+      {"icon": "🏆", "name": "Leaderboard & Achievements", "description": "Firebase-backed global scores with unlock notifications."}
+    ],
+    "Other": [
+      {"icon": "🏠", "name": "Core Application Module", "description": "Main business logic with clean separation of concerns."},
+      {"icon": "🔐", "name": "Authentication Layer", "description": "Secure user registration, login, and session management."},
+      {"icon": "📊", "name": "Dashboard & Reporting", "description": "Key metrics and outputs displayed in an intuitive interface."},
+      {"icon": "🔔", "name": "Notification System", "description": "In-app and email notifications for key events."},
+      {"icon": "🗄️", "name": "Data Storage Layer", "description": "Structured data persistence with backup and migration support."},
+      {"icon": "🔌", "name": "Integration Hub", "description": "Webhook and API connector for third-party services."}
+    ]
+  },
+
+  "enhancements": {
+    "Machine Learning / AI": [
+      {"category": "Model Quality", "title": "Add MLflow Experiment Tracking", "description": "Log every training run with parameters, metrics, and artifacts. Makes comparing 50 experiments trivial and impresses data-science hiring managers."},
+      {"category": "Explainability", "title": "SHAP / LIME Integration", "description": "Add a visual explanation layer so stakeholders can understand why the model made a prediction. Critical for regulated industries."},
+      {"category": "Deployment", "title": "Dockerised REST API", "description": "Containerise the model server with a health-check endpoint. Shows you can take ML from notebook to production."},
+      {"category": "Monitoring", "title": "Data Drift Detection", "description": "Implement Evidently AI or a custom KS-test pipeline to alert when incoming data diverges from training distribution."},
+      {"category": "UX", "title": "Interactive Streamlit Demo", "description": "Build a one-page demo app where recruiters can upload data and see live predictions — no engineering setup required."}
+    ],
+    "Web Development": [
+      {"category": "Performance", "title": "Edge Caching with CDN", "description": "Deploy static assets to a CDN and add cache-control headers. Demonstrates awareness of real-world web architecture."},
+      {"category": "Testing", "title": "Cypress E2E Test Suite", "description": "Write end-to-end tests for critical user journeys. A passing Cypress suite in CI is a strong signal to senior engineers."},
+      {"category": "Security", "title": "OWASP Top-10 Hardening", "description": "Audit and fix SQL injection, XSS, CSRF, and broken auth vulnerabilities. Document your remediation steps in the README."},
+      {"category": "Accessibility", "title": "WCAG 2.1 AA Compliance", "description": "Add aria-labels, keyboard nav, and colour contrast fixes. Most job listings mention accessibility — this sets you apart."},
+      {"category": "Observability", "title": "Sentry Error Tracking", "description": "Integrate Sentry (free tier) for real-time error alerting and performance tracing from day one."}
+    ],
+    "Data Science / Analytics": [
+      {"category": "Automation", "title": "Airflow / Prefect DAG", "description": "Schedule your data pipeline with dependency management and retry logic — converts a script to a production pipeline."},
+      {"category": "Quality", "title": "Great Expectations Data Contracts", "description": "Define and validate data expectations automatically. Shows you understand data reliability at scale."},
+      {"category": "Storytelling", "title": "Executive Slide Deck Generator", "description": "Auto-generate a PowerPoint/PDF summary of key insights from the analysis — adds business communication value."},
+      {"category": "Scale", "title": "Dask / Spark for Big Data", "description": "Swap pandas for Dask to handle datasets that don't fit in memory, demonstrating scalability awareness."},
+      {"category": "Collaboration", "title": "DVC Data Versioning", "description": "Track dataset versions alongside code changes with DVC — makes the project fully reproducible."}
+    ],
+    "Cybersecurity": [
+      {"category": "Detection", "title": "ML-Based Anomaly Detection", "description": "Replace rule-only detection with an Isolation Forest or Autoencoder model to catch zero-day patterns."},
+      {"category": "Automation", "title": "SOAR Playbook Integration", "description": "Connect alert triggers to automated response playbooks using open-source TheHive or custom webhooks."},
+      {"category": "Compliance", "title": "CIS Benchmark Audit Reports", "description": "Auto-generate compliance reports against CIS controls. Instantly relevant for any GRC-adjacent role."},
+      {"category": "Intelligence", "title": "Threat Feed Integration", "description": "Pull IOCs from AbuseIPDB, VirusTotal, and OTX to enrich alerts with real-world context."},
+      {"category": "Simulation", "title": "Attack Simulation Module", "description": "Add a controlled red-team module (MITRE ATT&CK aligned) to validate detection coverage."}
+    ],
+    "DevOps / Cloud": [
+      {"category": "Reliability", "title": "Chaos Engineering Tests", "description": "Use Chaos Monkey or Litmus to validate resilience under failure — shows SRE-level thinking."},
+      {"category": "Cost", "title": "FinOps Dashboard", "description": "Build a cost-by-service breakdown dashboard using cloud billing APIs — immediately valuable to any DevOps team."},
+      {"category": "Security", "title": "Policy-as-Code with OPA", "description": "Enforce infrastructure policies using Open Policy Agent. Gatekeep deployments that violate security rules."},
+      {"category": "GitOps", "title": "ArgoCD / Flux Continuous Delivery", "description": "Add GitOps-based deployment so every merge to main triggers a controlled rollout automatically."},
+      {"category": "Observability", "title": "Distributed Tracing with Jaeger", "description": "Instrument services with OpenTelemetry and visualise request flows — critical for microservices debugging."}
+    ],
+    "Mobile Development": [
+      {"category": "Performance", "title": "Golden Baseline Testing", "description": "Capture UI golden images and run pixel-diff tests in CI to catch unintended visual regressions."},
+      {"category": "Monetisation", "title": "In-App Purchase Flow", "description": "Implement a subscription or one-time IAP flow (sandbox mode) — demonstrates commercial product thinking."},
+      {"category": "Engagement", "title": "Deep Personalisation Engine", "description": "Use onboarding data to personalise content and notifications — a measurable retention driver."},
+      {"category": "Quality", "title": "Automated UI Tests (Detox)", "description": "Run Detox E2E tests on a real device simulator in CI. Rare skill that stands out in mobile job applications."},
+      {"category": "Analytics", "title": "Funnel & Retention Dashboards", "description": "Implement Mixpanel or Firebase Analytics funnels to visualise drop-off at each onboarding step."}
+    ],
+    "Blockchain / Web3": [
+      {"category": "Security", "title": "Formal Smart Contract Audit", "description": "Run Slither and Mythril static analysis and document findings. Mimics a professional audit process."},
+      {"category": "UX", "title": "Gasless Transactions (EIP-2771)", "description": "Implement meta-transactions so users don't need ETH for gas — dramatically improves UX for non-crypto users."},
+      {"category": "Scalability", "title": "Layer-2 Integration", "description": "Deploy on Polygon, Arbitrum, or Optimism and benchmark gas savings vs L1. Highly relevant in 2024+."},
+      {"category": "Analytics", "title": "On-Chain Metrics Dashboard", "description": "Build a Dune Analytics query set or custom subgraph to visualise protocol health metrics."},
+      {"category": "Interoperability", "title": "Cross-Chain Bridge", "description": "Implement a simple token bridge between two testnets using Chainlink CCIP or LayerZero."}
+    ],
+    "Computer Vision": [
+      {"category": "Accuracy", "title": "Data Augmentation Pipeline", "description": "Add Albumentations-based augmentation (flips, jitter, mosaic) to improve model generalisation on small datasets."},
+      {"category": "Performance", "title": "TensorRT / ONNX Optimisation", "description": "Export your model to ONNX and benchmark latency improvement vs raw PyTorch. Shows production awareness."},
+      {"category": "Deployment", "title": "Edge Deployment on Raspberry Pi", "description": "Run inference on edge hardware using TFLite or OpenVINO — expands scope from cloud to IoT/edge."},
+      {"category": "Active Learning", "title": "Human-in-the-Loop Annotation", "description": "Route low-confidence predictions to a human reviewer and retrain automatically — a self-improving system."},
+      {"category": "Tracking", "title": "Multi-Object Tracking (DeepSORT)", "description": "Add DeepSORT tracking to turn per-frame detection into persistent object trajectories."}
+    ],
+    "NLP / LLM": [
+      {"category": "Accuracy", "title": "RAG Reranking Layer", "description": "Add a cross-encoder reranker (BGE, Cohere Rerank) on top of initial retrieval to dramatically cut hallucinations."},
+      {"category": "Evaluation", "title": "LLM-as-a-Judge Evaluation", "description": "Use GPT-4 / Claude as an automated evaluator to score response quality at scale without human labels."},
+      {"category": "Personalisation", "title": "User Memory System", "description": "Persist user preferences and prior conversations to give the assistant long-term memory across sessions."},
+      {"category": "Safety", "title": "Guardrails AI Integration", "description": "Add content filtering, topic restriction, and output validation using Guardrails AI or NVIDIA NeMo Guardrails."},
+      {"category": "Cost", "title": "Semantic Caching Layer", "description": "Cache LLM responses for semantically similar queries using Redis + embeddings. Can cut API costs by 40–60%."}
+    ],
+    "Embedded / IoT": [
+      {"category": "Reliability", "title": "Watchdog Timer & OTA Updates", "description": "Implement hardware watchdog and over-the-air firmware updates — production essentials for IoT devices."},
+      {"category": "Security", "title": "TLS + Device Authentication", "description": "Add mTLS certificate-based device auth to the MQTT broker — critical for commercial IoT deployments."},
+      {"category": "Intelligence", "title": "TinyML On-Device Inference", "description": "Deploy a TFLite Micro model for on-device anomaly detection, reducing cloud dependency and latency."},
+      {"category": "Scalability", "title": "Fleet Management Dashboard", "description": "Build a multi-device management UI showing device health, config, and remote command dispatch."},
+      {"category": "Power", "title": "Adaptive Duty-Cycle Sampling", "description": "Adjust sensor polling frequency dynamically based on activity level to extend battery life 3–5×."}
+    ],
+    "Game Development": [
+      {"category": "Content", "title": "Procedural Level Generation", "description": "Add Wave Function Collapse or Perlin noise-based generation for infinite replayability."},
+      {"category": "AI", "title": "Utility AI for NPCs", "description": "Replace simple FSMs with a utility-based scoring system for more believable NPC decision-making."},
+      {"category": "Multiplayer", "title": "Real-Time Multiplayer (Mirror/Photon)", "description": "Add authoritative server networking for 2–4 player co-op or competition — rare and highly valued."},
+      {"category": "Analytics", "title": "Game Telemetry & Heatmaps", "description": "Log player positions, deaths, and item usage to generate heatmaps for level design iteration."},
+      {"category": "Monetisation", "title": "Cosmetic Economy System", "description": "Implement an in-game currency and cosmetic shop (no pay-to-win) with persistence — shows live-ops thinking."}
+    ],
+    "Other": [
+      {"category": "Automation", "title": "Workflow Automation Engine", "description": "Add trigger-action automation so repetitive tasks run without manual intervention."},
+      {"category": "Integration", "title": "Webhook & API Ecosystem", "description": "Build outbound webhooks and an API-key-based integration layer for third-party apps."},
+      {"category": "Analytics", "title": "Built-In Usage Analytics", "description": "Track feature adoption and surface usage insights in an admin dashboard."},
+      {"category": "Collaboration", "title": "Multi-User & Role System", "description": "Add team workspaces, invites, and role-based access to make the project enterprise-ready."},
+      {"category": "Reliability", "title": "Comprehensive Test Coverage", "description": "Reach 80%+ test coverage with unit, integration, and contract tests. Document the strategy."}
+    ]
+  },
+
+  "implementation_plans": {
+    "Machine Learning / AI": [
+      {
+        "title": "Problem Framing & Dataset Acquisition",
+        "description": "Define the problem type (classification, regression, generation), identify success metrics, and source or collect the dataset.",
+        "tasks": ["Write a one-page problem statement", "Research public datasets (Kaggle, HuggingFace, UCI)", "Define train/val/test splits and acceptance criteria"]
+      },
+      {
+        "title": "Data Exploration & Preprocessing",
+        "description": "Perform EDA to understand distributions, correlations, and anomalies. Build a reproducible preprocessing pipeline.",
+        "tasks": ["Run descriptive statistics and visualise distributions", "Handle missing values, outliers, and class imbalance", "Engineer features and encode categoricals"]
+      },
+      {
+        "title": "Model Development & Experimentation",
+        "description": "Establish a baseline model, then systematically experiment with architectures and hyperparameters tracked in MLflow.",
+        "tasks": ["Train baseline (logistic regression / simple DNN)", "Experiment with advanced models (XGBoost, Transformer)", "Tune with Optuna or GridSearchCV; log all runs"]
+      },
+      {
+        "title": "Evaluation & Explainability",
+        "description": "Evaluate on the held-out test set, generate SHAP explanations, and document failure modes.",
+        "tasks": ["Compute final metrics on test set", "Generate SHAP waterfall plots for sample predictions", "Document model card and known limitations"]
+      },
+      {
+        "title": "Deployment & Monitoring",
+        "description": "Containerise the model, deploy to a REST API, and set up drift monitoring.",
+        "tasks": ["Build FastAPI prediction endpoint with request validation", "Dockerise and write docker-compose", "Set up Evidently drift alerts on incoming data"]
+      }
+    ],
+    "Web Development": [
+      {
+        "title": "Architecture & Setup",
+        "description": "Design system architecture, choose the tech stack, initialise the repo, and configure CI/CD from day one.",
+        "tasks": ["Draw entity-relationship diagram and API contract", "Scaffold frontend (Vite/Next) + backend (FastAPI/Express)", "Configure GitHub Actions CI with lint + test jobs"]
+      },
+      {
+        "title": "Core Backend & Database",
+        "description": "Build and test all API endpoints with proper error handling, validation, and database migrations.",
+        "tasks": ["Define data models and run initial migrations", "Implement CRUD endpoints with Pydantic/Zod validation", "Write unit tests for each endpoint (Pytest/Jest)"]
+      },
+      {
+        "title": "Frontend Implementation",
+        "description": "Build reusable component library, wire up API calls, and implement responsive layouts.",
+        "tasks": ["Create design tokens and base component library", "Implement pages with real API data (no mocks)", "Add loading states, error boundaries, and empty states"]
+      },
+      {
+        "title": "Auth, Security & Performance",
+        "description": "Add authentication, harden security headers, and optimise bundle size and database queries.",
+        "tasks": ["Implement JWT auth with refresh token rotation", "Add CORS, rate limiting, and OWASP header hardening", "Profile and fix N+1 queries; add caching layer"]
+      },
+      {
+        "title": "Testing, Polish & Launch",
+        "description": "Write E2E tests, fix accessibility issues, and prepare for production handoff.",
+        "tasks": ["Write Cypress E2E tests for critical paths", "Run Lighthouse audit; fix to 90+ score", "Write deployment docs and record demo video"]
+      }
+    ],
+    "Data Science / Analytics": [
+      {
+        "title": "Data Discovery & Requirements",
+        "description": "Identify data sources, define key business questions, and set up the project environment.",
+        "tasks": ["Interview stakeholders to list top 5 business questions", "Audit available data sources and access permissions", "Set up Jupyter environment with version-controlled notebooks"]
+      },
+      {
+        "title": "Data Engineering Pipeline",
+        "description": "Build automated, scheduled data ingestion and cleaning workflows.",
+        "tasks": ["Write ETL scripts for each data source", "Implement Great Expectations data quality checks", "Schedule with Airflow DAG or cron job"]
+      },
+      {
+        "title": "Analysis & Modelling",
+        "description": "Perform statistical analysis and build predictive models to answer business questions.",
+        "tasks": ["EDA: distributions, correlations, segment analysis", "Build baseline statistical and ML models", "Validate with holdout data and document assumptions"]
+      },
+      {
+        "title": "Visualisation & Dashboard",
+        "description": "Turn insights into an interactive, self-serve dashboard.",
+        "tasks": ["Design dashboard wireframes with stakeholder input", "Build Streamlit/Plotly Dash or Power BI dashboard", "Add filters, drill-down, and data export capability"]
+      },
+      {
+        "title": "Reporting & Handoff",
+        "description": "Document methodology, generate executive summary, and enable self-service.",
+        "tasks": ["Write methodology doc with assumptions and caveats", "Auto-generate weekly PDF report with key metrics", "Record walkthrough video and write README"]
+      }
+    ],
+    "Other": [
+      {
+        "title": "Discovery & Planning",
+        "description": "Define scope, identify stakeholders, and create a prioritised feature backlog.",
+        "tasks": ["Write a project brief with goals and non-goals", "Break work into milestones and estimate effort", "Set up project management tool (Linear/Trello)"]
+      },
+      {
+        "title": "Core Implementation",
+        "description": "Build the most valuable features first, iterating on feedback.",
+        "tasks": ["Implement MVP feature set with basic UI", "Add data persistence and core business logic", "Write unit tests for critical paths"]
+      },
+      {
+        "title": "Integration & Testing",
+        "description": "Connect all modules, run integration tests, and fix bugs.",
+        "tasks": ["Integration test all module boundaries", "Run performance profiling and fix bottlenecks", "User acceptance testing with at least 3 testers"]
+      },
+      {
+        "title": "Polish & Documentation",
+        "description": "Refine UX, write documentation, and prepare portfolio materials.",
+        "tasks": ["Fix all P0/P1 bugs from testing phase", "Write comprehensive README with setup + demo", "Record demo video and publish to GitHub"]
+      },
+      {
+        "title": "Review & Iteration",
+        "description": "Collect feedback and implement one round of meaningful improvements.",
+        "tasks": ["Share with peers or mentors for code review", "Implement top 3 feedback items", "Update documentation to reflect changes"]
+      }
+    ]
+  },
+
+  "resources": {
+    "Machine Learning / AI": [
+      {"icon": "📦", "name": "Kaggle Datasets", "type": "Public Dataset Platform"},
+      {"icon": "🤗", "name": "HuggingFace Hub", "type": "Models & Datasets"},
+      {"icon": "📊", "name": "MLflow", "type": "Experiment Tracking (Free)"},
+      {"icon": "🧪", "name": "Weights & Biases (free tier)", "type": "Experiment Tracking"},
+      {"icon": "🐍", "name": "Scikit-learn Docs", "type": "ML Library Reference"},
+      {"icon": "☁️", "name": "Google Colab", "type": "Free GPU Compute"},
+      {"icon": "📜", "name": "Papers With Code", "type": "SOTA Benchmarks & Papers"},
+      {"icon": "🔬", "name": "Evidently AI", "type": "Data & Model Monitoring (Free)"}
+    ],
+    "Web Development": [
+      {"icon": "📄", "name": "MDN Web Docs", "type": "Web Standards Reference"},
+      {"icon": "🐘", "name": "Neon / Supabase (free tier)", "type": "Managed PostgreSQL"},
+      {"icon": "🔐", "name": "Auth0 / Clerk (free tier)", "type": "Authentication"},
+      {"icon": "🚀", "name": "Vercel / Render (free tier)", "type": "Hosting"},
+      {"icon": "📡", "name": "Postman", "type": "API Testing"},
+      {"icon": "🧪", "name": "Playwright / Cypress", "type": "E2E Testing"},
+      {"icon": "📈", "name": "Sentry (free tier)", "type": "Error Monitoring"},
+      {"icon": "🎨", "name": "Figma (free tier)", "type": "UI Design"}
+    ],
+    "Data Science / Analytics": [
+      {"icon": "🐍", "name": "Pandas / NumPy Docs", "type": "Data Manipulation"},
+      {"icon": "📊", "name": "Plotly / Streamlit", "type": "Visualisation"},
+      {"icon": "✅", "name": "Great Expectations", "type": "Data Quality (Free)"},
+      {"icon": "🔄", "name": "Airflow (local)", "type": "Pipeline Orchestration"},
+      {"icon": "💾", "name": "DuckDB", "type": "In-Process Analytics DB"},
+      {"icon": "📁", "name": "Kaggle / UCI ML Repo", "type": "Sample Datasets"},
+      {"icon": "📜", "name": "Statsmodels Docs", "type": "Statistical Modelling"},
+      {"icon": "🤝", "name": "DVC", "type": "Data Versioning (Free)"}
+    ],
+    "Cybersecurity": [
+      {"icon": "🐉", "name": "Kali Linux", "type": "Security OS"},
+      {"icon": "🔍", "name": "Nmap", "type": "Network Scanner"},
+      {"icon": "📋", "name": "MITRE ATT&CK", "type": "Threat Framework"},
+      {"icon": "🐍", "name": "Scapy", "type": "Packet Manipulation"},
+      {"icon": "🕵️", "name": "Wireshark", "type": "Packet Analysis"},
+      {"icon": "🛡️", "name": "OWASP ZAP", "type": "Web App Scanner (Free)"},
+      {"icon": "📊", "name": "ELK Stack", "type": "Log Analysis"},
+      {"icon": "🔑", "name": "Hashcat", "type": "Password Auditing"}
+    ],
+    "DevOps / Cloud": [
+      {"icon": "🐋", "name": "Docker Hub", "type": "Container Registry"},
+      {"icon": "⎈", "name": "Minikube / k3s", "type": "Local Kubernetes"},
+      {"icon": "🏗️", "name": "Terraform Registry", "type": "IaC Modules"},
+      {"icon": "📈", "name": "Prometheus + Grafana", "type": "Monitoring (Free)"},
+      {"icon": "☁️", "name": "AWS Free Tier", "type": "Cloud Platform"},
+      {"icon": "🔒", "name": "HashiCorp Vault (free)", "type": "Secrets Management"},
+      {"icon": "🔄", "name": "GitHub Actions", "type": "CI/CD"},
+      {"icon": "📋", "name": "Argo CD", "type": "GitOps (Free)"}
+    ],
+    "Other": [
+      {"icon": "📖", "name": "GitHub Docs", "type": "Version Control & CI/CD"},
+      {"icon": "🗄️", "name": "SQLite / PostgreSQL", "type": "Database"},
+      {"icon": "🔌", "name": "Postman", "type": "API Testing"},
+      {"icon": "📊", "name": "Grafana (free tier)", "type": "Dashboards & Monitoring"},
+      {"icon": "📝", "name": "Notion / Confluence", "type": "Documentation"},
+      {"icon": "🧪", "name": "Pytest / Jest", "type": "Testing Frameworks"},
+      {"icon": "🎨", "name": "Figma (free tier)", "type": "Prototyping"},
+      {"icon": "🚀", "name": "Render / Railway (free tier)", "type": "Hosting"}
+    ]
+  },
+
+  "advanced_ideas": {
+    "Machine Learning / AI": [
+      {"title": "Federated Learning Extension", "description": "Train across multiple client devices without centralising data — privacy-preserving and cutting-edge."},
+      {"title": "AutoML Wrapper", "description": "Integrate FLAML or Auto-Sklearn to automatically benchmark model families and select the best performer."},
+      {"title": "Real-Time Streaming Inference", "description": "Deploy the model on Kafka-streamed data with Faust for live predictions at scale."},
+      {"title": "Model Quantisation & Edge Deploy", "description": "Compress the model to INT8 precision with ONNX Runtime and deploy on a Raspberry Pi."}
+    ],
+    "Web Development": [
+      {"title": "Micro-Frontend Architecture", "description": "Split the frontend into independently deployable modules using Module Federation — enterprise-scale pattern."},
+      {"title": "AI-Powered Search", "description": "Replace keyword search with semantic vector search (pgvector / Typesense) for dramatically better results."},
+      {"title": "Real-Time Collaborative Editing", "description": "Add Yjs CRDTs for conflict-free simultaneous editing like Notion/Figma."},
+      {"title": "Web Assembly Performance Module", "description": "Rewrite performance-critical logic in Rust compiled to WASM for near-native speed in the browser."}
+    ],
+    "Data Science / Analytics": [
+      {"title": "Causal Inference Analysis", "description": "Use DoWhy or EconML to go beyond correlation — identify causal drivers of key metrics."},
+      {"title": "Synthetic Data Generation", "description": "Use SDV or CTGAN to generate privacy-preserving synthetic datasets for testing and sharing."},
+      {"title": "Real-Time Streaming Pipeline", "description": "Replace batch ETL with Apache Kafka + Faust for real-time data processing and alerting."},
+      {"title": "Multi-Modal Analysis", "description": "Combine structured data with unstructured text or images for richer, more complete insights."}
+    ],
+    "Other": [
+      {"title": "AI-Powered Personalisation", "description": "Add a recommendation engine using collaborative filtering to personalise the user experience."},
+      {"title": "GraphQL Federation", "description": "Expose a unified GraphQL gateway over multiple microservices for flexible, client-driven data fetching."},
+      {"title": "Event Sourcing & CQRS", "description": "Replace CRUD with an event-sourced architecture for perfect audit trails and temporal queries."},
+      {"title": "Chaos Engineering Suite", "description": "Add fault injection tests to validate resilience — shows SRE-level thinking in any domain."}
+    ]
+  }
+}
